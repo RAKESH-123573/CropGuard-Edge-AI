@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CropGuard Edge AI
 
 CropGuard Edge AI is a full-stack web application for real-time crop disease detection using a CNN-based TensorFlow model deployed locally on edge devices.
